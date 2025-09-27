@@ -1,0 +1,30 @@
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  margin: 4px 8px 14px;
+  border-radius: 12px;
+  background: #f7f7f9;
+  border: 1px solid #eee;
+}
+
+.brand {
+  font-weight: 700;
+  color: #1B3C53;
+  letter-spacing: .2px;
+}
+
+.right-controls { display: flex; gap: 8px; padding-right: 4px; }
+
+.btn-primary,
+.btn-secondary {
+  border: none; cursor: pointer; border-radius: 10px; font-weight: 600;
+  padding: 8px 12px;
+}
+
+.btn-primary { background: #1B3C53; color: #fff; }
+.btn-primary:hover { filter: brightness(.95); }
+
+.btn-secondary { background: #64748b; color: #fff; }
+.btn-secondary:hover { filter: brightness(.95); }

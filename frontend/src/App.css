@@ -1,0 +1,11 @@
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background-color: #F9F3EF;
+  color: #1B3C53;
+  margin: 0; padding: 2rem;
+}
+.container {
+  max-width: 980px; margin: 0 auto; background: #fff;
+  border-radius: 14px; box-shadow: 0 8px 26px rgba(0,0,0,.06);
+  padding: 18px 22px 24px;
+}
